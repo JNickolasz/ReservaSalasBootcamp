@@ -1,0 +1,21 @@
+Funcionalidades: 
+Usuário:
+- criar usuario
+- buscar usuario
+- deletar usuario
+...
+
+Salas: 
+- listar salas
+- listar salas diponíveis
+- listar salas reservadas 
+- buscar salas por id
+- criar sala
+...
+
+Reservas: 
+- criar reserva 
+- deletar reserva 
+- editar reserva
+- listar reservas
+...
